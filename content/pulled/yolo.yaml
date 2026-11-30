@@ -1,5 +1,5 @@
 slug: yolo
-pulled_at: 2026-11-29T17:47:32.900Z # chain head 125917369 at read time
+pulled_at: 2026-11-30T22:30:26.827Z # chain head 126868152 at read time
 chain: robinhood-chain
 addresses:
   - address: "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA"
@@ -17,7 +17,7 @@ addresses:
     safe: null
     created_block: 10204613
     created_at: 2026-07-15T07:15:15.000Z
-    holders: 14859
+    holders: 14854
     errors: []
   - address: "0xA5aAb3F0c6EeadF30Ef1D3Eb997108E976351feB"
     label: PonsLaunchFactory (token creator / launchFactory())
@@ -83,35 +83,63 @@ addresses:
 metrics: []
 market:
   token_address: "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA"
-  pulled_at: 2026-11-29T17:47:32.900Z
+  pulled_at: 2026-11-30T22:30:26.827Z
   pairs:
     - dex: uniswap
       pair_address: "0x52FcB1D83191E06ef2d2D9f460609CA22a923558"
       quote_symbol: WETH
-      price_usd: 0.000177
-      liquidity_usd: 41855.37
-      volume_h24: 427.54
-      volume_h6: 243.45
+      price_usd: 0.0001906
+      liquidity_usd: 43552.29
+      volume_h24: 5691.84
+      volume_h6: 742.21
       txns_h24:
-        buys: 20
+        buys: 40
         sells: 43
-      price_change_h24: -0.03
-      market_cap: 171715
-      fdv: 171715
+      price_change_h24: 5.45
+      market_cap: 184897
+      fdv: 184897
       created_at: 2026-07-15T07:15:15.000Z
-  liquidity_usd: 41855.37
-  volume_h24: 427.54
-  trades_h24: 63
-  price_usd: 0.000177
-  price_change_h24: -0.03
-  market_cap_usd: 171715
-  fdv_usd: 171715
-  fdv: 171715
+    - dex: uniswap
+      pair_address: "0x4ab52f3a1ac4f4c751d410bb7386d457ae3c86de9c45d00f05246a96e83c4ba4"
+      quote_symbol: ETH
+      price_usd: 0.0002072
+      liquidity_usd: 27.31
+      volume_h24: 0.91
+      volume_h6: null
+      txns_h24:
+        buys: 2
+        sells: 0
+      price_change_h24: 5.94
+      market_cap: 201041
+      fdv: 201041
+      created_at: 2026-09-12T05:48:50.000Z
+    - dex: uniswap
+      pair_address: "0x1f7C0377e377e88e2F7984109E233Ecf9af7E77C"
+      quote_symbol: YOLO
+      price_usd: 0.00005121
+      liquidity_usd: 9.66
+      volume_h24: 0.5
+      volume_h6: 0.19
+      txns_h24:
+        buys: 1
+        sells: 1
+      price_change_h24: -3.8
+      market_cap: 51213
+      fdv: 51213
+      created_at: 2026-10-05T01:15:45.000Z
+  liquidity_usd: 43589.26
+  volume_h24: 5693.25
+  trades_h24: 87
+  price_usd: 0.0001906
+  price_change_h24: 5.45
+  market_cap_usd: 184897
+  fdv_usd: 184897
+  fdv: 184897
   first_pair_at: 2026-07-15T07:15:15.000Z
-  top10_share: 0.2868816382680269
-  top10_share_ex_pools: 0.173665310074759
+  top10_share: 0.2824129822916095
+  top10_share_ex_pools: 0.174458156435173
   burned_share: 0.0300001695646613
-  top10_as_of: 2026-11-29T17:47:32.900Z
+  top10_as_of: 2026-11-30T22:30:26.827Z
   launchpad:
     slug: pons
     via: factory
@@ -120,9 +148,11 @@ market:
   rialto: null
   pair_asset: null
   volume_disagreement: null
-  errors: []
+  errors:
+    - step: rialto
+      message: 'router/tickers: HTTP 400: {"error":"failed to load CoinGecko tickers"}'
 structure:
-  pulled_at: 2026-11-29T17:47:32.900Z
+  pulled_at: 2026-11-30T22:30:26.827Z
   mint: no-mint-function
   mint_as_of: 2026-10-14T14:30:31.556Z
   renounced: null
@@ -133,22 +163,32 @@ structure:
       holder_kind: null
       reason: no ERC-20 LP token at the pair address; v3/v4 position, not checked
       as_of: null
+    - pair: "0x4ab52f3a1ac4f4c751d410bb7386d457ae3c86de9c45d00f05246a96e83c4ba4"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
+    - pair: "0x1f7C0377e377e88e2F7984109E233Ecf9af7E77C"
+      locked_share: null
+      holder_kind: null
+      reason: no ERC-20 LP token at the pair address; v3/v4 position, not checked
+      as_of: null
   errors:
     - step: renounced
       message: owner() was not present or could not be read
 activity:
-  pulled_at: 2026-11-29T17:47:32.900Z
+  pulled_at: 2026-11-30T22:30:26.827Z
   addresses:
     - address: "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA"
       label: YOLO token (PonsLauncherToken)
       role: token
-      transactions_count: 74609
+      transactions_count: 74621
       token_transfers_count: 88
-      last_tx_at: 2026-11-29T17:00:10.000Z
+      last_tx_at: 2026-11-30T20:34:41.000Z
       last_method: approve
-      txns_24h: 6
+      txns_24h: 11
       launches_24h: null
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-11-30T22:30:26.827Z
       stale_since: null
       errors: []
     - address: "0xA5aAb3F0c6EeadF30Ef1D3Eb997108E976351feB"
@@ -160,7 +200,7 @@ activity:
       last_method: launchToken
       txns_24h: 0
       launches_24h: 0
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-11-30T22:30:26.827Z
       stale_since: null
       errors: []
     - address: "0x52FcB1D83191E06ef2d2D9f460609CA22a923558"
@@ -178,19 +218,19 @@ activity:
     - address: "0x736D76699C26D0d966744cAe304C000d471f7F35"
       label: PonsLaunchLocker (UNI-V3-POS 129850)
       role: vault
-      transactions_count: 962831
-      token_transfers_count: 3672858
-      last_tx_at: 2026-11-29T17:47:04.000Z
+      transactions_count: 963326
+      token_transfers_count: 3674313
+      last_tx_at: 2026-11-30T22:23:01.000Z
       last_method: collectFees
-      txns_24h: 98
+      txns_24h: 100
       launches_24h: null
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-11-30T22:30:26.827Z
       stale_since: null
       errors:
         - step: txns_24h capped
           message: stopped after 2 pages; count is a floor
-  last_activity_at: 2026-11-29T17:47:04.000Z
-  txns_24h: 104
+  last_activity_at: 2026-11-30T22:23:01.000Z
+  txns_24h: 111
   launches_24h: 0
   window_as_of: 2026-11-26T18:59:13.157Z
   stale_since: 2026-11-26T18:59:13.157Z
@@ -202,9 +242,9 @@ reads:
       status: read
       reason: token DexScreener trade count changed; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xdc649d3e222d57432a22e8f379308221fcdf366866a20ca1d42118a08180f316"
+      signal: "0x204a05f884bba4b6f5307b5bfbd74ecdd879c3f7c80d0006e381622101a1b0e3"
       code_hash: 5f828f45a3eab4d4
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -212,9 +252,9 @@ reads:
       status: read
       reason: token DexScreener trade count changed; 24h walk refreshed
       signal_value: null
-      signal: "0xdc649d3e222d57432a22e8f379308221fcdf366866a20ca1d42118a08180f316"
+      signal: "0x204a05f884bba4b6f5307b5bfbd74ecdd879c3f7c80d0006e381622101a1b0e3"
       code_hash: 5f828f45a3eab4d4
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: null
       credits: 20
     - kind: address
@@ -224,7 +264,7 @@ reads:
       signal_value: null
       signal: "0x11519f7d65219eaa8865867838b9d6ce7510a7f8cb2c0389c78da34cddecd417"
       code_hash: 50c6c7da2460b2a0
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: 2026-11-27T18:56:59.757Z
       credits: 0
     - kind: activity
@@ -234,7 +274,7 @@ reads:
       signal_value: null
       signal: "0x11519f7d65219eaa8865867838b9d6ce7510a7f8cb2c0389c78da34cddecd417"
       code_hash: 50c6c7da2460b2a0
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: 2026-11-27T18:56:59.757Z
       credits: 0
     - kind: address
@@ -244,7 +284,7 @@ reads:
       signal_value: null
       signal: "0x3220c669bb301911925c7d60d7a2910111a578afe4f25a278f37bcf0d88c9736"
       code_hash: 20924fdb1ff64436
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: 2026-11-26T18:59:13.157Z
       credits: 0
     - kind: activity
@@ -254,7 +294,7 @@ reads:
       signal_value: null
       signal: "0x3220c669bb301911925c7d60d7a2910111a578afe4f25a278f37bcf0d88c9736"
       code_hash: 20924fdb1ff64436
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: 2026-11-26T18:59:13.157Z
       credits: 0
     - kind: address
@@ -262,9 +302,9 @@ reads:
       status: read
       reason: vault signal changed; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xc261cbd9c0b9224b6ebf73b319deddab91f2f35621ecc55ca47c74dd2a7a9cb3"
+      signal: "0x8d379df493328c770610b6afbc0bb6f59a712be3ad67d20f107e318df7b07dfc"
       code_hash: c4d5c9cd74db6ea5
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: null
       credits: 0
     - kind: activity
@@ -272,45 +312,45 @@ reads:
       status: read
       reason: vault signal changed; 24h walk refreshed
       signal_value: null
-      signal: "0xc261cbd9c0b9224b6ebf73b319deddab91f2f35621ecc55ca47c74dd2a7a9cb3"
+      signal: "0x8d379df493328c770610b6afbc0bb6f59a712be3ad67d20f107e318df7b07dfc"
       code_hash: c4d5c9cd74db6ea5
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: null
       credits: 0
     - kind: top10
       address: "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA"
       status: read
       reason: token change signal changed
-      signal_value: 63
+      signal_value: 87
       signal: null
       code_hash: null
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: null
       credits: 20
     - kind: structure
       address: "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA"
       status: unchanged
       reason: contract code hash unchanged; verified ABI not re-read
-      signal_value: 63
+      signal_value: 87
       signal: null
       code_hash: 5f828f45a3eab4d4
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: 2026-10-14T14:30:31.556Z
       credits: 0
     - kind: lp
       address: "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA"
       status: read
       reason: token change signal changed
-      signal_value: 63
+      signal_value: 87
       signal: null
       code_hash: null
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-11-30T22:30:26.827Z
       stale_since: null
-      credits: 20
+      credits: 40
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-11-29T17:47:32.900Z
-  last_success_at: 2026-11-29T17:47:32.900Z
+  attempted_at: 2026-11-30T22:30:26.827Z
+  last_success_at: 2026-11-30T22:30:26.827Z
   reason: "evidenced provisional identity, relevant and active: daily (not editorial approval)"
 errors: []
