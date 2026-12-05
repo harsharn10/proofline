@@ -1,5 +1,5 @@
 slug: doge-1
-pulled_at: 2026-11-28T17:31:27.928Z # chain head 125179699 at read time
+pulled_at: 2026-12-05T17:57:13.412Z # chain head 130842956 at read time
 chain: robinhood-chain
 addresses:
   - address: "0x3eC8A8174129D5cBeCef67eE2AF8621319c34c03"
@@ -17,7 +17,7 @@ addresses:
     safe: null
     created_block: 52628301
     created_at: 2026-09-02T13:57:59.000Z
-    holders: 2714
+    holders: 2703
     errors: []
   - address: "0x3711ceA4feaDE896C913C68F01Eda97Cb06D1A42"
     label: PonsV2LaunchDeployer
@@ -53,7 +53,7 @@ addresses:
       signers:
         - "0x1320a2b04a9e9ff511c7209c9669ebfe13cc818e"
         - "0x3825e7b3ff17637b08219e99d78b6c622b73f5b7"
-        - "0xa3fdd3a2e9a537c9e84c1661283fd8efb0bff0b8"
+        - "0xdbdee0d5db2ea4b2b74d435f43d5741888f9de67"
     created_block: 26841846
     created_at: 2026-08-03T14:41:19.000Z
     holders: null
@@ -92,7 +92,7 @@ addresses:
       signers:
         - "0x1320a2b04a9e9ff511c7209c9669ebfe13cc818e"
         - "0x3825e7b3ff17637b08219e99d78b6c622b73f5b7"
-        - "0xa3fdd3a2e9a537c9e84c1661283fd8efb0bff0b8"
+        - "0xdbdee0d5db2ea4b2b74d435f43d5741888f9de67"
     created_block: 26841867
     created_at: 2026-08-03T14:41:21.000Z
     holders: null
@@ -114,7 +114,7 @@ addresses:
       signers:
         - "0x1320a2b04a9e9ff511c7209c9669ebfe13cc818e"
         - "0x3825e7b3ff17637b08219e99d78b6c622b73f5b7"
-        - "0xa3fdd3a2e9a537c9e84c1661283fd8efb0bff0b8"
+        - "0xdbdee0d5db2ea4b2b74d435f43d5741888f9de67"
     created_block: 26841845
     created_at: 2026-08-03T14:41:19.000Z
     holders: null
@@ -134,7 +134,7 @@ addresses:
     safe: null
     created_block: 28653171
     created_at: 2026-08-05T17:07:53.000Z
-    holders: 366
+    holders: 359
     errors: []
   - address: "0x3582C0Ed4324cb742266401E56C68d026118EbA3"
     label: DOGE1 ticker collision (LongLauncher, not this row)
@@ -151,26 +151,40 @@ addresses:
     safe: null
     created_block: 17274880
     created_at: 2026-07-23T12:07:27.000Z
-    holders: 150
+    holders: 148
     errors: []
 metrics: []
 market:
   token_address: "0x3eC8A8174129D5cBeCef67eE2AF8621319c34c03"
-  pulled_at: 2026-11-28T17:31:27.928Z
-  pairs: []
-  liquidity_usd: null
-  volume_h24: null
-  trades_h24: null
-  price_usd: null
-  price_change_h24: null
-  market_cap_usd: null
-  fdv_usd: null
-  fdv: null
-  first_pair_at: null
-  top10_share: 0.6267714703504095
-  top10_share_ex_pools: 0.2641105509043354
+  pulled_at: 2026-12-05T17:57:13.412Z
+  pairs:
+    - dex: uniswap
+      pair_address: "0x037dea9a1851a87f997c42cc9bf18659675f642d01d28fc7b1cc94695a0ad54c"
+      quote_symbol: SPCX
+      price_usd: 0.0000238
+      liquidity_usd: 13523.3
+      volume_h24: 41.28
+      volume_h6: null
+      txns_h24:
+        buys: 1
+        sells: 3
+      price_change_h24: -2.32
+      market_cap: 23808
+      fdv: 23808
+      created_at: 2026-09-02T14:00:58.000Z
+  liquidity_usd: 13523.3
+  volume_h24: 41.28
+  trades_h24: 4
+  price_usd: 0.0000238
+  price_change_h24: -2.32
+  market_cap_usd: 23808
+  fdv_usd: 23808
+  fdv: 23808
+  first_pair_at: 2026-09-02T14:00:58.000Z
+  top10_share: 0.6267741900433763
+  top10_share_ex_pools: 0.2641889838055111
   burned_share: 0
-  top10_as_of: 2026-11-28T17:31:27.928Z
+  top10_as_of: 2026-12-05T17:57:13.412Z
   launchpad:
     slug: pons
     via: creator
@@ -179,9 +193,11 @@ market:
   rialto: null
   pair_asset: null
   volume_disagreement: null
-  errors: []
+  errors:
+    - step: rialto
+      message: 'router/tickers: HTTP 400: {"error":"failed to load CoinGecko tickers"}'
 structure:
-  pulled_at: 2026-11-28T17:31:27.928Z
+  pulled_at: 2026-12-05T17:57:13.412Z
   mint: no-mint-function
   mint_as_of: 2026-09-10T15:55:20.710Z
   renounced: null
@@ -196,18 +212,18 @@ structure:
     - step: renounced
       message: owner() was not present or could not be read
 activity:
-  pulled_at: 2026-11-28T17:31:27.928Z
+  pulled_at: 2026-12-05T17:57:13.412Z
   addresses:
     - address: "0x3eC8A8174129D5cBeCef67eE2AF8621319c34c03"
       label: DOGE-1 token (PonsV2LauncherToken bytecode)
       role: token
-      transactions_count: 4806
+      transactions_count: 4814
       token_transfers_count: 4
-      last_tx_at: 2026-11-26T06:42:10.000Z
+      last_tx_at: 2026-12-04T11:58:10.000Z
       last_method: approve
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
     - address: "0x3711ceA4feaDE896C913C68F01Eda97Cb06D1A42"
@@ -219,19 +235,19 @@ activity:
       last_method: null
       txns_24h: 0
       launches_24h: 0
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
     - address: "0x7eD598BcEf8bd9Edd8C97A195C6d13f40801EC7e"
       label: PonsV2LaunchFactory (token launchFactory)
       role: factory
-      transactions_count: 324430
-      token_transfers_count: 42784
-      last_tx_at: 2026-11-28T17:26:38.000Z
+      transactions_count: 324808
+      token_transfers_count: 42859
+      last_tx_at: 2026-12-05T16:21:10.000Z
       last_method: launchToken
-      txns_24h: 87
-      launches_24h: 52
-      window_as_of: 2026-11-28T17:31:27.928Z
+      txns_24h: 30
+      launches_24h: 13
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
     - address: "0x73c35E838fFfE4ed0c415906655605a0D8b75137"
@@ -243,19 +259,19 @@ activity:
       last_method: buy
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
     - address: "0xe33E9E479dF8802cb0866d5d05258bEc4cF62948"
       label: PonsV2LaunchAndBuy (create tx to)
       role: router
-      transactions_count: 408466
-      token_transfers_count: 314824
-      last_tx_at: 2026-11-28T17:30:15.000Z
+      transactions_count: 410567
+      token_transfers_count: 315469
+      last_tx_at: 2026-12-05T17:56:28.000Z
       last_method: launchAndBuy
-      txns_24h: 100
+      txns_24h: 99
       launches_24h: null
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors:
         - step: txns_24h capped
@@ -264,24 +280,24 @@ activity:
       label: V2LaunchLocker (graduated position)
       role: vault
       transactions_count: 15
-      token_transfers_count: 37884
+      token_transfers_count: 37948
       last_tx_at: 2026-09-13T14:42:33.000Z
       last_method: isLocked
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
     - address: "0xbFa87Fa76e712d8102B38e0a4b9ACDC85c78A2f9"
       label: DOGE-1 ticker collision (Pons v2, not this row)
       role: token
-      transactions_count: 2159
+      transactions_count: 2164
       token_transfers_count: 2
-      last_tx_at: 2026-11-28T14:26:27.000Z
+      last_tx_at: 2026-12-05T07:21:57.000Z
       last_method: approve
-      txns_24h: 1
+      txns_24h: 2
       launches_24h: null
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
     - address: "0x3582C0Ed4324cb742266401E56C68d026118EbA3"
@@ -290,16 +306,16 @@ activity:
       transactions_count: 1969
       token_transfers_count: 7
       last_tx_at: 2026-11-17T10:33:04.000Z
-      last_method: "0x095ea7b3"
+      last_method: approve
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-28T17:31:27.928Z
+      window_as_of: 2026-12-05T17:57:13.412Z
       stale_since: null
       errors: []
-  last_activity_at: 2026-11-28T17:30:15.000Z
-  txns_24h: 188
-  launches_24h: 52
-  window_as_of: 2026-11-28T17:31:27.928Z
+  last_activity_at: 2026-12-05T17:56:28.000Z
+  txns_24h: 131
+  launches_24h: 13
+  window_as_of: 2026-12-05T17:57:13.412Z
   stale_since: null
 reads:
   tier: live
@@ -309,9 +325,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x629acf98e0746db871f48be5267bfeb215adda32176482b8cacfd444fc0698c2"
+      signal: "0x372707dfa04b5e426fea74e26269ec70645aa7fac14c53e470404e598763e23d"
       code_hash: 49fe6de3d139f7a5
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -319,9 +335,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x629acf98e0746db871f48be5267bfeb215adda32176482b8cacfd444fc0698c2"
+      signal: "0x372707dfa04b5e426fea74e26269ec70645aa7fac14c53e470404e598763e23d"
       code_hash: 49fe6de3d139f7a5
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: address
@@ -331,7 +347,7 @@ reads:
       signal_value: null
       signal: "0x849d092ee4ed37d8138636839c28aabd2878e445cb68ba99c4cdafa11a778b2e"
       code_hash: 03e83a4788c83fb5
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
     - kind: activity
@@ -341,7 +357,7 @@ reads:
       signal_value: null
       signal: "0x849d092ee4ed37d8138636839c28aabd2878e445cb68ba99c4cdafa11a778b2e"
       code_hash: 03e83a4788c83fb5
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: address
@@ -349,9 +365,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xafe412a721c1e9e3bf9b6c599ba8302002031f3aa60970e0aad4e96649c9b837"
+      signal: "0x95f16a39243eaa9161e988343e8b32521ad37384994ed138eef6ad9928c75423"
       code_hash: 2ac92839c8aafdd8
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
     - kind: activity
@@ -359,9 +375,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0xafe412a721c1e9e3bf9b6c599ba8302002031f3aa60970e0aad4e96649c9b837"
+      signal: "0x95f16a39243eaa9161e988343e8b32521ad37384994ed138eef6ad9928c75423"
       code_hash: 2ac92839c8aafdd8
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
     - kind: address
@@ -371,7 +387,7 @@ reads:
       signal_value: null
       signal: "0xd91a817f4450691725f01620e9ab1c0e2e3d2c0f141cb2a7b67799c3c0ee9704"
       code_hash: 00d046b81ff32d9e
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -381,7 +397,7 @@ reads:
       signal_value: null
       signal: "0xd91a817f4450691725f01620e9ab1c0e2e3d2c0f141cb2a7b67799c3c0ee9704"
       code_hash: 00d046b81ff32d9e
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: address
@@ -389,9 +405,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xbf83f3590c48c2e5fe76cb03f74ae38c532d13038754ab888192c0847a51846f"
+      signal: "0x29dc5e147b00208e3f88ec1c96e21d12b27365d8c39a4beb2951baece74fb807"
       code_hash: 8557d5489003bbc0
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
     - kind: activity
@@ -399,9 +415,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0xbf83f3590c48c2e5fe76cb03f74ae38c532d13038754ab888192c0847a51846f"
+      signal: "0x29dc5e147b00208e3f88ec1c96e21d12b27365d8c39a4beb2951baece74fb807"
       code_hash: 8557d5489003bbc0
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
     - kind: address
@@ -411,7 +427,7 @@ reads:
       signal_value: null
       signal: "0x6aadee9a92af9eed4ebdc725889365f0446b1ccad858113d917b409a9f080559"
       code_hash: 693ee37f225b5208
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
     - kind: activity
@@ -421,7 +437,7 @@ reads:
       signal_value: null
       signal: "0x6aadee9a92af9eed4ebdc725889365f0446b1ccad858113d917b409a9f080559"
       code_hash: 693ee37f225b5208
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: address
@@ -429,9 +445,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xcd03a642a25236625b0f8d108f4507f93b42289448261a7a8ad652c2f0c7237b"
+      signal: "0xd1460468b04c8155c91d8adcf941b354f21848aef7529e08d32257a2c943e954"
       code_hash: 33ee368334e73ccd
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -439,9 +455,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0xcd03a642a25236625b0f8d108f4507f93b42289448261a7a8ad652c2f0c7237b"
+      signal: "0xd1460468b04c8155c91d8adcf941b354f21848aef7529e08d32257a2c943e954"
       code_hash: 33ee368334e73ccd
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: address
@@ -451,7 +467,7 @@ reads:
       signal_value: null
       signal: "0x4b3ae0605fb1fd11ce6a2d6b1ff82d10f201585345d003201a9f92edd075d0ec"
       code_hash: d6778098513fa311
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -461,43 +477,43 @@ reads:
       signal_value: null
       signal: "0x4b3ae0605fb1fd11ce6a2d6b1ff82d10f201585345d003201a9f92edd075d0ec"
       code_hash: d6778098513fa311
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: top10
       address: "0x3eC8A8174129D5cBeCef67eE2AF8621319c34c03"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 4
       signal: null
       code_hash: null
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 20
     - kind: structure
       address: "0x3eC8A8174129D5cBeCef67eE2AF8621319c34c03"
       status: unchanged
       reason: contract code hash unchanged; verified ABI not re-read
-      signal_value: null
+      signal_value: 4
       signal: null
       code_hash: 49fe6de3d139f7a5
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: 2026-09-10T15:55:20.710Z
       credits: 0
     - kind: lp
       address: "0x3eC8A8174129D5cBeCef67eE2AF8621319c34c03"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 4
       signal: null
       code_hash: null
-      checked_at: 2026-11-28T17:31:27.928Z
+      checked_at: 2026-12-05T17:57:13.412Z
       stale_since: null
       credits: 0
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-11-28T17:31:27.928Z
-  last_success_at: 2026-11-28T17:31:27.928Z
+  attempted_at: 2026-12-05T17:57:13.412Z
+  last_success_at: 2026-12-05T17:57:13.412Z
   reason: "recent own activity or seed observation window: weekly"
 errors: []
