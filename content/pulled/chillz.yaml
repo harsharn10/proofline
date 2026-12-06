@@ -1,5 +1,5 @@
 slug: chillz
-pulled_at: 2026-11-29T17:47:32.900Z # chain head 125917369 at read time
+pulled_at: 2026-12-06T17:51:15.910Z # chain head 131628991 at read time
 chain: robinhood-chain
 addresses:
   - address: "0x5B6Ef408c4eBb166788C0cA4cB644f12AC757777"
@@ -17,7 +17,7 @@ addresses:
     safe: null
     created_block: 51203005
     created_at: 2026-08-31T21:59:10.000Z
-    holders: 509
+    holders: 504
     errors: []
   - address: "0x7777C8743C88B3aff3cf262135beF2c8b2e83333"
     label: FlapTaxTokenV3 implementation
@@ -73,21 +73,35 @@ addresses:
 metrics: []
 market:
   token_address: "0x5B6Ef408c4eBb166788C0cA4cB644f12AC757777"
-  pulled_at: 2026-11-29T17:47:32.900Z
-  pairs: []
-  liquidity_usd: null
-  volume_h24: null
-  trades_h24: null
-  price_usd: null
-  price_change_h24: null
-  market_cap_usd: null
-  fdv_usd: null
-  fdv: null
-  first_pair_at: null
-  top10_share: 0.6615820884492079
+  pulled_at: 2026-12-06T17:51:15.910Z
+  pairs:
+    - dex: uniswap
+      pair_address: "0x31a03eB2751456eE01B09546Fbb5be2E3b9e7ba9"
+      quote_symbol: NFLX
+      price_usd: 0.0000127
+      liquidity_usd: 10603.65
+      volume_h24: 138.78
+      volume_h6: 37.78
+      txns_h24:
+        buys: 0
+        sells: 2
+      price_change_h24: -1.43
+      market_cap: 12308
+      fdv: 12308
+      created_at: 2026-08-31T22:00:05.000Z
+  liquidity_usd: 10603.65
+  volume_h24: 138.78
+  trades_h24: 2
+  price_usd: 0.0000127
+  price_change_h24: -1.43
+  market_cap_usd: 12308
+  fdv_usd: 12308
+  fdv: 12308
+  first_pair_at: 2026-08-31T22:00:05.000Z
+  top10_share: 0.6822077072797313
   top10_share_ex_pools: 0.2609001381178806
   burned_share: 0.030977648581923
-  top10_as_of: 2026-11-29T17:47:32.900Z
+  top10_as_of: 2026-12-06T17:51:15.910Z
   launchpad: null
   rialto: null
   pair_asset:
@@ -95,9 +109,9 @@ market:
     name: Netflix
     address: "0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8"
     category: stock
-    tokenized_value_usd: 507966.01
-    tokenized_shares: 8336.878489999996
-    change_7d: 10421.1
+    tokenized_value_usd: 430455.1
+    tokenized_shares: 7424.199699999994
+    change_7d: -6607.54
     source_url: https://analytics.rialto.xyz/tokenization
   volume_disagreement: null
   errors:
@@ -106,33 +120,33 @@ market:
     - step: launchpad
       message: creator 0x26605f322f7fF986f381bB9A6e3f5DAb0bEaEb09 did not match a launchpad factory, curve or known launcher deployer
 structure:
-  pulled_at: 2026-11-29T17:47:32.900Z
+  pulled_at: 2026-12-06T17:51:15.910Z
   mint: unknown
   mint_as_of: null
   renounced: true
-  renounced_as_of: 2026-11-29T17:47:32.900Z
+  renounced_as_of: 2026-12-06T17:51:15.910Z
   lp:
     - pair: "0x31a03eB2751456eE01B09546Fbb5be2E3b9e7ba9"
-      locked_share: 0.9962100232712956
+      locked_share: 0.996119499822788
       holder_kind: burn
       reason: null
-      as_of: 2026-11-01T16:00:34.458Z
+      as_of: 2026-12-06T17:51:15.910Z
   errors:
     - step: mint
       message: verified ABI unavailable
 activity:
-  pulled_at: 2026-11-29T17:47:32.900Z
+  pulled_at: 2026-12-06T17:51:15.910Z
   addresses:
     - address: "0x5B6Ef408c4eBb166788C0cA4cB644f12AC757777"
       label: CHILLZ token (EIP-1167 FlapTaxTokenV3 clone)
       role: token
-      transactions_count: 1780
-      token_transfers_count: 9759
-      last_tx_at: 2026-11-21T18:38:25.000Z
-      last_method: "0x095ea7b3"
+      transactions_count: 1781
+      token_transfers_count: 9775
+      last_tx_at: 2026-12-03T13:36:08.000Z
+      last_method: approve
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-12-06T17:51:15.910Z
       stale_since: null
       errors: []
     - address: "0x7777C8743C88B3aff3cf262135beF2c8b2e83333"
@@ -144,37 +158,37 @@ activity:
       last_method: null
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-12-06T17:51:15.910Z
       stale_since: null
       errors: []
     - address: "0x26605f322f7fF986f381bB9A6e3f5DAb0bEaEb09"
       label: Flap Factory (token creator)
       role: factory
-      transactions_count: 434735
-      token_transfers_count: 4692243
-      last_tx_at: 2026-11-28T23:17:34.000Z
-      last_method: swapExactInput
-      txns_24h: 2
+      transactions_count: 435282
+      token_transfers_count: 4701822
+      last_tx_at: 2026-12-06T17:44:42.000Z
+      last_method: newTokenV6
+      txns_24h: 53
       launches_24h: 0
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-12-06T17:51:15.910Z
       stale_since: null
       errors: []
     - address: "0x31a03eB2751456eE01B09546Fbb5be2E3b9e7ba9"
       label: Uniswap v2 CHILLZ/NFLX mainPool
       role: other
       transactions_count: 1
-      token_transfers_count: 25193
+      token_transfers_count: 25219
       last_tx_at: 2026-11-21T06:09:42.000Z
       last_method: approve
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-11-29T17:47:32.900Z
+      window_as_of: 2026-12-06T17:51:15.910Z
       stale_since: null
       errors: []
-  last_activity_at: 2026-11-28T23:17:34.000Z
-  txns_24h: 2
+  last_activity_at: 2026-12-06T17:44:42.000Z
+  txns_24h: 53
   launches_24h: 0
-  window_as_of: 2026-11-29T17:47:32.900Z
+  window_as_of: 2026-12-06T17:51:15.910Z
   stale_since: null
 reads:
   tier: live
@@ -184,9 +198,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x734fa9cc1576525fffcfc3b992fc9a668c95efa3787b3bc2c61b72e27c29fb7c"
+      signal: "0x979cd7b0ce9124c6b270231b5735d63196be18e081c68e71dae27aad596cd2b2"
       code_hash: b42b53285a1d55e6
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -194,9 +208,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x734fa9cc1576525fffcfc3b992fc9a668c95efa3787b3bc2c61b72e27c29fb7c"
+      signal: "0x979cd7b0ce9124c6b270231b5735d63196be18e081c68e71dae27aad596cd2b2"
       code_hash: b42b53285a1d55e6
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: address
@@ -206,7 +220,7 @@ reads:
       signal_value: null
       signal: null
       code_hash: 4e3c182c60ade369
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -216,7 +230,7 @@ reads:
       signal_value: null
       signal: null
       code_hash: 4e3c182c60ade369
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: address
@@ -224,9 +238,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x6715e307b50eef824fa092ceb7162244f71bf0d008fd34b2f9c9557dd9a87f69"
+      signal: "0x1eb259bc4c4d80b271bccf90eb2233d993869300c0c0890b08ba0d67e951bc6b"
       code_hash: 2ecd7cd605e6ebf1
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -234,11 +248,11 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x6715e307b50eef824fa092ceb7162244f71bf0d008fd34b2f9c9557dd9a87f69"
+      signal: "0x1eb259bc4c4d80b271bccf90eb2233d993869300c0c0890b08ba0d67e951bc6b"
       code_hash: 2ecd7cd605e6ebf1
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
-      credits: 20
+      credits: 40
     - kind: address
       address: "0x31a03eB2751456eE01B09546Fbb5be2E3b9e7ba9"
       status: read
@@ -246,7 +260,7 @@ reads:
       signal_value: null
       signal: "0x07b0da8922a301c3731a26221b1900b17dfcd1b3bb570006f82cddbc8010ec5c"
       code_hash: 253e73296b7d4550
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -256,43 +270,43 @@ reads:
       signal_value: null
       signal: "0x07b0da8922a301c3731a26221b1900b17dfcd1b3bb570006f82cddbc8010ec5c"
       code_hash: 253e73296b7d4550
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: top10
       address: "0x5B6Ef408c4eBb166788C0cA4cB644f12AC757777"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 2
       signal: null
       code_hash: null
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: structure
       address: "0x5B6Ef408c4eBb166788C0cA4cB644f12AC757777"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 2
       signal: null
       code_hash: b42b53285a1d55e6
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
       credits: 20
     - kind: lp
       address: "0x5B6Ef408c4eBb166788C0cA4cB644f12AC757777"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 2
       signal: null
       code_hash: null
-      checked_at: 2026-11-29T17:47:32.900Z
+      checked_at: 2026-12-06T17:51:15.910Z
       stale_since: null
-      credits: 0
+      credits: 40
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-11-29T17:47:32.900Z
-  last_success_at: 2026-11-29T17:47:32.900Z
+  attempted_at: 2026-12-06T17:51:15.910Z
+  last_success_at: 2026-12-06T17:51:15.910Z
   reason: "recent own activity or seed observation window: weekly"
 errors: []
