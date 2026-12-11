@@ -1,5 +1,5 @@
 slug: crudecat
-pulled_at: 2026-12-03T11:31:14.131Z # chain head 128948067 at read time
+pulled_at: 2026-12-11T02:35:44.027Z # chain head 135192620 at read time
 chain: robinhood-chain
 addresses:
   - address: "0xBD957Cc9f1e94617792F37bC40f2F299e78AcF3e"
@@ -17,7 +17,7 @@ addresses:
     safe: null
     created_block: 19395214
     created_at: 2026-07-25T23:12:52.000Z
-    holders: 5674
+    holders: 5671
     errors: []
   - address: "0xb7fA26c6fcB8801cAbc538B82A6e80Ae1C43cb00"
     label: Circus launchpad (token launchpad())
@@ -90,35 +90,49 @@ addresses:
 metrics: []
 market:
   token_address: "0xBD957Cc9f1e94617792F37bC40f2F299e78AcF3e"
-  pulled_at: 2026-12-03T11:31:14.131Z
+  pulled_at: 2026-12-11T02:35:44.027Z
   pairs:
     - dex: uniswap
       pair_address: "0xc3a873867C79b234A5179BeC2899846376258BeD"
       quote_symbol: USO
-      price_usd: 0.000003136
-      liquidity_usd: 4877.9
-      volume_h24: 0.39
-      volume_h6: 0.39
+      price_usd: 0.000002985
+      liquidity_usd: 4662.56
+      volume_h24: 5.29
+      volume_h6: null
       txns_h24:
         buys: 0
         sells: 2
-      price_change_h24: -0.35
-      market_cap: 3136
-      fdv: 3136
+      price_change_h24: -0.17
+      market_cap: 2986
+      fdv: 2986
       created_at: 2026-07-25T23:26:11.000Z
-  liquidity_usd: 4877.9
-  volume_h24: 0.39
+    - dex: uniswap
+      pair_address: "0x7011d9c752a6cd60ce59dbb02c83998a13f021ecf5547e025b588cba853ba101"
+      quote_symbol: USDG
+      price_usd: 0.000004913
+      liquidity_usd: 2.38
+      volume_h24: null
+      volume_h6: null
+      txns_h24:
+        buys: 0
+        sells: 0
+      price_change_h24: null
+      market_cap: 4914
+      fdv: 4914
+      created_at: 2026-08-15T02:14:13.000Z
+  liquidity_usd: 4664.94
+  volume_h24: 5.29
   trades_h24: 2
-  price_usd: 0.000003136
-  price_change_h24: -0.35
-  market_cap_usd: 3136
-  fdv_usd: 3136
-  fdv: 3136
+  price_usd: 0.000002985
+  price_change_h24: -0.17
+  market_cap_usd: 2986
+  fdv_usd: 2986
+  fdv: 2986
   first_pair_at: 2026-07-25T23:26:11.000Z
-  top10_share: 0.917284323912248
-  top10_share_ex_pools: 0.1266887499444822
+  top10_share: 0.9181052676182528
+  top10_share_ex_pools: 0.1278212088026347
   burned_share: 0
-  top10_as_of: 2026-12-03T11:31:14.131Z
+  top10_as_of: 2026-12-11T02:35:44.027Z
   launchpad: null
   rialto: null
   pair_asset:
@@ -126,9 +140,9 @@ market:
     name: United States Oil Fund
     address: "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344"
     category: etf
-    tokenized_value_usd: 1738257.41
-    tokenized_shares: 11950.071600000017
-    change_7d: 69668.92
+    tokenized_value_usd: 2201756.63
+    tokenized_shares: 16045.44987000001
+    change_7d: -4011.36
     source_url: https://analytics.rialto.xyz/tokenization
   volume_disagreement: null
   errors:
@@ -138,10 +152,8 @@ market:
       message: creator 0x673c82AC17660D67C31c62E23AB2b68812891532 did not match a launchpad factory, curve or known launcher deployer
     - step: launchpad
       message: addresses/0xBD957Cc9f1e94617792F37bC40f2F299e78AcF3e did not return creator_address_hash
-    - step: rialto
-      message: 'router/tickers: HTTP 400: {"error":"failed to load CoinGecko tickers"}'
 structure:
-  pulled_at: 2026-12-03T11:31:14.131Z
+  pulled_at: 2026-12-11T02:35:44.027Z
   mint: no-mint-function
   mint_as_of: 2026-09-10T15:55:20.710Z
   renounced: null
@@ -152,46 +164,51 @@ structure:
       holder_kind: null
       reason: no ERC-20 LP token at the pair address; v3/v4 position, not checked
       as_of: null
+    - pair: "0x7011d9c752a6cd60ce59dbb02c83998a13f021ecf5547e025b588cba853ba101"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
   errors:
     - step: renounced
       message: owner() was not present or could not be read
 activity:
-  pulled_at: 2026-12-03T11:31:14.131Z
+  pulled_at: 2026-12-11T02:35:44.027Z
   addresses:
     - address: "0xBD957Cc9f1e94617792F37bC40f2F299e78AcF3e"
       label: CRUDECAT token (CircusQuoteTokenV3)
       role: token
-      transactions_count: 42340
+      transactions_count: 42344
       token_transfers_count: 30
-      last_tx_at: 2026-12-03T08:05:08.000Z
+      last_tx_at: 2026-12-08T08:35:15.000Z
       last_method: approve
-      txns_24h: 1
+      txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-03T11:31:14.131Z
+      window_as_of: 2026-12-11T02:35:44.027Z
       stale_since: null
       errors: []
     - address: "0xb7fA26c6fcB8801cAbc538B82A6e80Ae1C43cb00"
       label: Circus launchpad (token launchpad())
       role: factory
-      transactions_count: 143804
-      token_transfers_count: 133337
-      last_tx_at: 2026-12-02T05:44:10.000Z
-      last_method: sell
-      txns_24h: 0
+      transactions_count: 143817
+      token_transfers_count: 133339
+      last_tx_at: 2026-12-10T16:26:27.000Z
+      last_method: claimCreatorFees
+      txns_24h: 1
       launches_24h: 0
-      window_as_of: 2026-12-03T11:31:14.131Z
+      window_as_of: 2026-12-11T02:35:44.027Z
       stale_since: null
       errors: []
     - address: "0xc3a873867C79b234A5179BeC2899846376258BeD"
       label: Uniswap v3 CRUDECAT/USO 1% pool
       role: other
       transactions_count: 1
-      token_transfers_count: 136558
+      token_transfers_count: 136597
       last_tx_at: 2026-08-17T23:08:13.000Z
       last_method: increaseObservationCardinalityNext
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-03T11:31:14.131Z
+      window_as_of: 2026-12-11T02:35:44.027Z
       stale_since: null
       errors: []
     - address: "0x7D687dd0e3bf5025FbAc010042a5943300c8463a"
@@ -203,7 +220,7 @@ activity:
       last_method: grantRole
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-03T11:31:14.131Z
+      window_as_of: 2026-12-11T02:35:44.027Z
       stale_since: null
       errors: []
     - address: "0x74D4b708E6ce0748E4b968403E115dD69E60BE8F"
@@ -215,13 +232,13 @@ activity:
       last_method: grantRole
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-03T11:31:14.131Z
+      window_as_of: 2026-12-11T02:35:44.027Z
       stale_since: null
       errors: []
-  last_activity_at: 2026-12-03T08:05:08.000Z
+  last_activity_at: 2026-12-10T16:26:27.000Z
   txns_24h: 1
   launches_24h: 0
-  window_as_of: 2026-12-03T11:31:14.131Z
+  window_as_of: 2026-12-11T02:35:44.027Z
   stale_since: null
 reads:
   tier: live
@@ -231,9 +248,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x7a1653aa20a2fc71889018d3ce13a135689ef4db1d487f3618e0ea0c44cb8d71"
+      signal: "0x7133200a77d6ee1d5b7312ec505eeb3e51a9847f10b0623bea0cfa899abfc68f"
       code_hash: c37742211251bd06
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -241,9 +258,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x7a1653aa20a2fc71889018d3ce13a135689ef4db1d487f3618e0ea0c44cb8d71"
+      signal: "0x7133200a77d6ee1d5b7312ec505eeb3e51a9847f10b0623bea0cfa899abfc68f"
       code_hash: c37742211251bd06
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: address
@@ -251,9 +268,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x8b64d6ac82d62d85b53c2699a51ea97380c660fb7b4a5dc7964a93ae8fbddba3"
+      signal: "0xb75c5bf55a04914b5444a839fe9ddcd838758f3693dedae7112e9d8545c170cd"
       code_hash: 1347bf7670f8efc0
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -261,9 +278,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x8b64d6ac82d62d85b53c2699a51ea97380c660fb7b4a5dc7964a93ae8fbddba3"
+      signal: "0xb75c5bf55a04914b5444a839fe9ddcd838758f3693dedae7112e9d8545c170cd"
       code_hash: 1347bf7670f8efc0
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: address
@@ -273,7 +290,7 @@ reads:
       signal_value: null
       signal: "0xf35a0d0fd7b3e2aeebc593963979bfdaa6d23b318e8d37c52c901faee8d40999"
       code_hash: eadd873fb3783c6d
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -283,7 +300,7 @@ reads:
       signal_value: null
       signal: "0xf35a0d0fd7b3e2aeebc593963979bfdaa6d23b318e8d37c52c901faee8d40999"
       code_hash: eadd873fb3783c6d
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: address
@@ -293,7 +310,7 @@ reads:
       signal_value: null
       signal: "0xbcefefd1af90cef5142b60cd4d67a88bc24f4463500caeb01685505616ec04dc"
       code_hash: dff49a810b24778c
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -303,7 +320,7 @@ reads:
       signal_value: null
       signal: "0xbcefefd1af90cef5142b60cd4d67a88bc24f4463500caeb01685505616ec04dc"
       code_hash: dff49a810b24778c
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: address
@@ -313,7 +330,7 @@ reads:
       signal_value: null
       signal: "0x4434c3b85ab31411a5403968c24770ecd358a31aaf1f84582f5d7c9d5c51596a"
       code_hash: dff49a810b24778c
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -323,7 +340,7 @@ reads:
       signal_value: null
       signal: "0x4434c3b85ab31411a5403968c24770ecd358a31aaf1f84582f5d7c9d5c51596a"
       code_hash: dff49a810b24778c
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: top10
@@ -333,7 +350,7 @@ reads:
       signal_value: 2
       signal: null
       code_hash: null
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
     - kind: structure
@@ -343,7 +360,7 @@ reads:
       signal_value: 2
       signal: null
       code_hash: c37742211251bd06
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: 2026-09-10T15:55:20.710Z
       credits: 0
     - kind: lp
@@ -353,13 +370,13 @@ reads:
       signal_value: 2
       signal: null
       code_hash: null
-      checked_at: 2026-12-03T11:31:14.131Z
+      checked_at: 2026-12-11T02:35:44.027Z
       stale_since: null
       credits: 20
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-12-03T11:31:14.131Z
-  last_success_at: 2026-12-03T11:31:14.131Z
+  attempted_at: 2026-12-11T02:35:44.027Z
+  last_success_at: 2026-12-11T02:35:44.027Z
   reason: "recent own activity or seed observation window: weekly"
 errors: []
