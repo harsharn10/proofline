@@ -1,5 +1,5 @@
 slug: maxfi
-pulled_at: 2026-12-11T02:35:44.027Z # chain head 135192620 at read time
+pulled_at: 2026-12-18T15:45:44.460Z # chain head 141236487 at read time
 chain: robinhood-chain
 addresses:
   - address: "0x1195C074F898b7644bA732407619c9804dFE6DCE"
@@ -12,9 +12,17 @@ addresses:
       type: eip1967
       implementation: "0x999a74ddfde1575c4db454a0300d5f0351a891de"
       admin: "0x413ca90d38d964546c2fe03cb103df57372630f6"
-    owner: "0x6ac51a706539d4f5a326da2892520180858e25ff"
-    owner_type: eoa
-    safe: null
+    owner: "0x9eb081e49e45924d781e96fb5cb4b6f0c601fd57"
+    owner_type: safe
+    safe:
+      threshold: 4
+      signers:
+        - "0x968c980df12fa05fabd6d8fc28f1750fd5bf388f"
+        - "0x63410815f852b9468fd8992d2eafd005c3550157"
+        - "0x6a991106adb683e83cc533379ddede5b1a74d6bf"
+        - "0x32645b2d5115f69213e0d18d8a4f684e435a3db5"
+        - "0x8b3d60188d8f9b7d640afba318a9c587ed357269"
+        - "0x33b1176e7a65d13f3d50adc6bb4bebddc10b77f9"
     created_block: 16810524
     created_at: 2026-07-22T23:11:26.000Z
     holders: null
@@ -80,29 +88,37 @@ addresses:
       type: none
       implementation: null
       admin: null
-    owner: "0x6ac51a706539d4f5a326da2892520180858e25ff"
-    owner_type: eoa
-    safe: null
+    owner: "0x9eb081e49e45924d781e96fb5cb4b6f0c601fd57"
+    owner_type: safe
+    safe:
+      threshold: 4
+      signers:
+        - "0x968c980df12fa05fabd6d8fc28f1750fd5bf388f"
+        - "0x63410815f852b9468fd8992d2eafd005c3550157"
+        - "0x6a991106adb683e83cc533379ddede5b1a74d6bf"
+        - "0x32645b2d5115f69213e0d18d8a4f684e435a3db5"
+        - "0x8b3d60188d8f9b7d640afba318a9c587ed357269"
+        - "0x33b1176e7a65d13f3d50adc6bb4bebddc10b77f9"
     created_block: 16810502
     created_at: 2026-07-22T23:11:23.000Z
     holders: null
     errors: []
 metrics:
   - kind: tvl
-    value: 4038610
-    as_of: 2026-12-11T02:19:11.000Z
+    value: 4306177
+    as_of: 2026-12-18T14:19:35.000Z
     source_url: https://api.llama.fi/protocol/snuggle
   - kind: fees_24h
-    value: 16031
-    as_of: 2026-12-11T02:35:44.027Z
+    value: 10741
+    as_of: 2026-12-18T15:45:44.460Z
     source_url: https://api.llama.fi/summary/fees/snuggle?dataType=dailyFees
   - kind: revenue_24h
-    value: 2287
-    as_of: 2026-12-11T02:35:44.027Z
+    value: 1555
+    as_of: 2026-12-18T15:45:44.460Z
     source_url: https://api.llama.fi/summary/fees/snuggle?dataType=dailyRevenue
 market:
   token_address: null
-  pulled_at: 2026-12-11T02:35:44.027Z
+  pulled_at: 2026-12-18T15:45:44.460Z
   pairs: []
   liquidity_usd: null
   volume_h24: null
@@ -126,18 +142,18 @@ market:
       message: no robinhood-chain deployment with role token
 structure: null
 activity:
-  pulled_at: 2026-12-11T02:35:44.027Z
+  pulled_at: 2026-12-18T15:45:44.460Z
   addresses:
     - address: "0x1195C074F898b7644bA732407619c9804dFE6DCE"
       label: MaxFi Robinhood vault (SnuggleVault proxy)
       role: vault
-      transactions_count: 360891
-      token_transfers_count: 5258508
-      last_tx_at: 2026-12-11T02:35:41.000Z
-      last_method: withdraw
-      txns_24h: 87
+      transactions_count: 367067
+      token_transfers_count: 5430006
+      last_tx_at: 2026-12-18T15:45:07.000Z
+      last_method: harvest
+      txns_24h: 98
       launches_24h: null
-      window_as_of: 2026-12-11T02:35:44.027Z
+      window_as_of: 2026-12-18T15:45:44.460Z
       stale_since: null
       errors:
         - step: txns_24h capped
@@ -151,7 +167,7 @@ activity:
       last_method: null
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-11T02:35:44.027Z
+      window_as_of: 2026-12-18T15:45:44.460Z
       stale_since: null
       errors: []
     - address: "0x71b55E366a0F43260b1138A32c312ba7bb7F30F7"
@@ -163,37 +179,37 @@ activity:
       last_method: null
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-11T02:35:44.027Z
+      window_as_of: 2026-12-18T15:45:44.460Z
       stale_since: null
       errors: []
     - address: "0x76bDb43d2EC3b190087076649224F47A58C44eF2"
       label: UniswapV3Adapter
       role: other
       transactions_count: 0
-      token_transfers_count: 1214907
+      token_transfers_count: 1251363
       last_tx_at: 2026-07-22T23:11:57.000Z
       last_method: null
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-11T02:35:44.027Z
+      window_as_of: 2026-12-18T15:45:44.460Z
       stale_since: null
       errors: []
     - address: "0x413Ca90D38D964546c2fE03cB103df57372630F6"
       label: ProxyAdmin
       role: admin
-      transactions_count: 0
+      transactions_count: 1
       token_transfers_count: 0
-      last_tx_at: 2026-07-22T23:11:23.000Z
-      last_method: null
+      last_tx_at: 2026-12-17T08:29:09.000Z
+      last_method: transferOwnership
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-11T02:35:44.027Z
+      window_as_of: 2026-12-18T15:45:44.460Z
       stale_since: null
       errors: []
-  last_activity_at: 2026-12-11T02:35:41.000Z
-  txns_24h: 87
+  last_activity_at: 2026-12-18T15:45:07.000Z
+  txns_24h: 98
   launches_24h: null
-  window_as_of: 2026-12-11T02:35:44.027Z
+  window_as_of: 2026-12-18T15:45:44.460Z
   stale_since: null
 reads:
   tier: live
@@ -203,9 +219,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x6828252e17ed34028183872b499a7e36dc56011a78a74889524fc03f3879dae1"
+      signal: "0x5256a2dfcc4b6766ffbae11d152dbb2db27cb9d30e22f0677b95146bfc1b52eb"
       code_hash: 7685c811f1ab3140
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -213,9 +229,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x6828252e17ed34028183872b499a7e36dc56011a78a74889524fc03f3879dae1"
+      signal: "0x5256a2dfcc4b6766ffbae11d152dbb2db27cb9d30e22f0677b95146bfc1b52eb"
       code_hash: 7685c811f1ab3140
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 40
     - kind: address
@@ -225,7 +241,7 @@ reads:
       signal_value: null
       signal: "0xb3c08783e365700844ce6a592cafd6fdb3b54514a2e73fef0209ad3f65b0817e"
       code_hash: 384f201e59633145
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -235,7 +251,7 @@ reads:
       signal_value: null
       signal: "0xb3c08783e365700844ce6a592cafd6fdb3b54514a2e73fef0209ad3f65b0817e"
       code_hash: 384f201e59633145
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: address
@@ -245,7 +261,7 @@ reads:
       signal_value: null
       signal: "0x1ac4f7f5210e4ef4841ff7fa0a98087ed6065ae75221f323928795fda69d0593"
       code_hash: cfedba06e3db9d15
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -255,7 +271,7 @@ reads:
       signal_value: null
       signal: "0x1ac4f7f5210e4ef4841ff7fa0a98087ed6065ae75221f323928795fda69d0593"
       code_hash: cfedba06e3db9d15
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: address
@@ -265,7 +281,7 @@ reads:
       signal_value: null
       signal: "0x72b5215436ea9932325cc2a07ff135b46ae031de76e069a94e4f6a39a4b8ac05"
       code_hash: 4590b56df33ae7c4
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -275,7 +291,7 @@ reads:
       signal_value: null
       signal: "0x72b5215436ea9932325cc2a07ff135b46ae031de76e069a94e4f6a39a4b8ac05"
       code_hash: 4590b56df33ae7c4
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: address
@@ -283,9 +299,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xb643eb49800b43d18f9f8182d0eecbef9fcac4434bc21bb04c75f9ca4fab4b76"
+      signal: "0x8b9a5f1c5340b0888943290ab692ba6d87285d463ba4c98c1cf8e1a4fbb7c65c"
       code_hash: 8c33b31d2cc527e1
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -293,16 +309,16 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0xb643eb49800b43d18f9f8182d0eecbef9fcac4434bc21bb04c75f9ca4fab4b76"
+      signal: "0x8b9a5f1c5340b0888943290ab692ba6d87285d463ba4c98c1cf8e1a4fbb7c65c"
       code_hash: 8c33b31d2cc527e1
-      checked_at: 2026-12-11T02:35:44.027Z
+      checked_at: 2026-12-18T15:45:44.460Z
       stale_since: null
       credits: 20
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-12-11T02:35:44.027Z
-  last_success_at: 2026-12-11T02:35:44.027Z
+  attempted_at: 2026-12-18T15:45:44.460Z
+  last_success_at: 2026-12-18T15:45:44.460Z
   reason: "shared infrastructure representative: weekly"
 errors:
   - step: llama
