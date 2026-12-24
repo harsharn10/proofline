@@ -1,5 +1,5 @@
 slug: pipedog
-pulled_at: 2026-12-23T16:36:45.276Z # chain head 145008871 at read time
+pulled_at: 2026-12-24T16:28:34.182Z # chain head 145767724 at read time
 chain: robinhood-chain
 addresses:
   - address: "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6"
@@ -17,7 +17,7 @@ addresses:
     safe: null
     created_block: 21879606
     created_at: 2026-07-28T20:29:10.000Z
-    holders: 8812
+    holders: 8792
     errors: []
   - address: "0xB7f10f74B39291b9290b779978e19A7637C742D6"
     label: Uniswap v3 PIPEDOG/WETH 1% pool
@@ -56,49 +56,77 @@ addresses:
 metrics: []
 market:
   token_address: "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6"
-  pulled_at: 2026-12-23T16:36:45.276Z
+  pulled_at: 2026-12-24T16:28:34.182Z
   pairs:
     - dex: uniswap
       pair_address: "0xB7f10f74B39291b9290b779978e19A7637C742D6"
       quote_symbol: WETH
-      price_usd: 0.00005982
-      liquidity_usd: 1105141.43
-      volume_h24: 26857.15
-      volume_h6: 2700.61
+      price_usd: 0.00006216
+      liquidity_usd: 1154878.31
+      volume_h24: 42730.63
+      volume_h6: 18103.94
       txns_h24:
-        buys: 67
-        sells: 114
-      price_change_h24: -1.5
-      market_cap: 738607
-      fdv: 738607
+        buys: 76
+        sells: 96
+      price_change_h24: 3.97
+      market_cap: 767448
+      fdv: 767448
       created_at: 2026-07-28T20:31:52.000Z
+    - dex: uniswap
+      pair_address: "0x655fb1fb603523bac4d80618c7b83cb9c3cae6b534586286ba5396995932a507"
+      quote_symbol: PIPEDOG
+      price_usd: 0.0001219
+      liquidity_usd: 19.09
+      volume_h24: 0.43
+      volume_h6: 0.43
+      txns_h24:
+        buys: 1
+        sells: 0
+      price_change_h24: null
+      market_cap: 115750
+      fdv: 115750
+      created_at: 2026-09-06T21:22:05.000Z
     - dex: uniswap
       pair_address: "0xba8cd945230554065eebe27d1b09e7a1cc8efe6711f4286602270cee10921dca"
       quote_symbol: PIPEDOG
-      price_usd: 1.069e-7
-      liquidity_usd: 20.24
-      volume_h24: 0.36
+      price_usd: 1.218e-7
+      liquidity_usd: 22.43
+      volume_h24: 1.2
+      volume_h6: null
+      txns_h24:
+        buys: 3
+        sells: 0
+      price_change_h24: 9.71
+      market_cap: 122
+      fdv: 122
+      created_at: 2026-09-06T13:27:21.000Z
+    - dex: uniswap
+      pair_address: "0x7d669937bd4f790e275f8caf36806d5d7865858a154db2ca9b697851b71067c2"
+      quote_symbol: PIPEDOG
+      price_usd: 6.41e-8
+      liquidity_usd: 12.81
+      volume_h24: 0.13
       volume_h6: null
       txns_h24:
         buys: 1
         sells: 0
       price_change_h24: null
-      market_cap: 107
-      fdv: 107
-      created_at: 2026-09-06T13:27:21.000Z
-  liquidity_usd: 1105161.67
-  volume_h24: 26857.51
-  trades_h24: 182
-  price_usd: 0.00005982
-  price_change_h24: -1.5
-  market_cap_usd: 738607
-  fdv_usd: 738607
-  fdv: 738607
+      market_cap: 64
+      fdv: 64
+      created_at: 2026-09-07T00:45:30.000Z
+  liquidity_usd: 1154932.64
+  volume_h24: 42732.39
+  trades_h24: 177
+  price_usd: 0.00006216
+  price_change_h24: 3.97
+  market_cap_usd: 767448
+  fdv_usd: 767448
+  fdv: 767448
   first_pair_at: 2026-07-28T20:31:52.000Z
-  top10_share: 0.8592968261288243
-  top10_share_ex_pools: 0.1205580430398586
+  top10_share: 0.8595590174766609
+  top10_share_ex_pools: 0.1167798225145905
   burned_share: 0
-  top10_as_of: 2026-12-23T16:36:45.276Z
+  top10_as_of: 2026-12-24T16:28:34.182Z
   launchpad: null
   rialto: null
   pair_asset: null
@@ -109,7 +137,7 @@ market:
     - step: launchpad
       message: creator 0xa359E6190740930Bb65e611B553724b0CE73e814 did not match a launchpad factory, curve or known launcher deployer
 structure:
-  pulled_at: 2026-12-23T16:36:45.276Z
+  pulled_at: 2026-12-24T16:28:34.182Z
   mint: no-mint-function
   mint_as_of: 2026-10-13T16:57:23.795Z
   renounced: null
@@ -120,7 +148,17 @@ structure:
       holder_kind: null
       reason: no ERC-20 LP token at the pair address; v3/v4 position, not checked
       as_of: null
+    - pair: "0x655fb1fb603523bac4d80618c7b83cb9c3cae6b534586286ba5396995932a507"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
     - pair: "0xba8cd945230554065eebe27d1b09e7a1cc8efe6711f4286602270cee10921dca"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
+    - pair: "0x7d669937bd4f790e275f8caf36806d5d7865858a154db2ca9b697851b71067c2"
       locked_share: null
       holder_kind: null
       reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
@@ -129,18 +167,18 @@ structure:
     - step: renounced
       message: owner() was not present or could not be read
 activity:
-  pulled_at: 2026-12-23T16:36:45.276Z
+  pulled_at: 2026-12-24T16:28:34.182Z
   addresses:
     - address: "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6"
       label: PIPEDOG token (fixed-supply ERC-20)
       role: token
-      transactions_count: 28008
+      transactions_count: 28066
       token_transfers_count: 84
-      last_tx_at: 2026-12-23T16:31:06.000Z
+      last_tx_at: 2026-12-24T16:27:36.000Z
       last_method: transfer
-      txns_24h: 32
+      txns_24h: 63
       launches_24h: null
-      window_as_of: 2026-12-23T16:36:45.276Z
+      window_as_of: 2026-12-24T16:28:34.182Z
       stale_since: null
       errors: []
     - address: "0xB7f10f74B39291b9290b779978e19A7637C742D6"
@@ -158,18 +196,18 @@ activity:
     - address: "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA"
       label: UniswapV3Factory (pool creator)
       role: factory
-      transactions_count: 1129
+      transactions_count: 1131
       token_transfers_count: 9
-      last_tx_at: 2026-12-22T02:09:53.000Z
+      last_tx_at: 2026-12-24T15:36:07.000Z
       last_method: createPool
-      txns_24h: 0
-      launches_24h: 0
-      window_as_of: 2026-12-23T16:36:45.276Z
+      txns_24h: 7
+      launches_24h: 7
+      window_as_of: 2026-12-24T16:28:34.182Z
       stale_since: null
       errors: []
-  last_activity_at: 2026-12-23T16:31:06.000Z
-  txns_24h: 32
-  launches_24h: 0
+  last_activity_at: 2026-12-24T16:27:36.000Z
+  txns_24h: 70
+  launches_24h: 7
   window_as_of: 2026-12-19T14:59:17.576Z
   stale_since: 2026-12-19T14:59:17.576Z
 reads:
@@ -180,9 +218,9 @@ reads:
       status: read
       reason: token DexScreener trade count changed; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x68599cc0cfa6e529624d6565c4e53c260cd37582b353ecd80381ea1501b5cd04"
+      signal: "0x1fb162558db1d08c659245729497898293f387ed6a974082c65f403b4abff3b1"
       code_hash: 0eb8f1f8ff5c18d5
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -190,11 +228,11 @@ reads:
       status: read
       reason: token DexScreener trade count changed; 24h walk refreshed
       signal_value: null
-      signal: "0x68599cc0cfa6e529624d6565c4e53c260cd37582b353ecd80381ea1501b5cd04"
+      signal: "0x1fb162558db1d08c659245729497898293f387ed6a974082c65f403b4abff3b1"
       code_hash: 0eb8f1f8ff5c18d5
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: null
-      credits: 20
+      credits: 40
     - kind: address
       address: "0xB7f10f74B39291b9290b779978e19A7637C742D6"
       status: unchanged
@@ -202,7 +240,7 @@ reads:
       signal_value: null
       signal: "0xa4eaf8bb3382bb1931389264a8d20d764b57ccb9e250a11583ca6e2be3542103"
       code_hash: 7522f11ddb0571da
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: 2026-12-19T14:59:17.576Z
       credits: 0
     - kind: activity
@@ -212,63 +250,63 @@ reads:
       signal_value: null
       signal: "0xa4eaf8bb3382bb1931389264a8d20d764b57ccb9e250a11583ca6e2be3542103"
       code_hash: 7522f11ddb0571da
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: 2026-12-19T14:59:17.576Z
       credits: 0
     - kind: address
       address: "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA"
-      status: unchanged
-      reason: factory signal unchanged
+      status: read
+      reason: factory signal changed; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x572ae7feeaddbc4fd9fcabaa65748af8f9fb039b8083196c3d760c54b1da2ced"
+      signal: "0x33110e8a60701ca6571344f95e4de9d0756379642120a4d6b2f4f27430c08694"
       code_hash: 3cd490900c66ab69
-      checked_at: 2026-12-23T16:36:45.276Z
-      stale_since: 2026-12-22T16:43:36.116Z
+      checked_at: 2026-12-24T16:28:34.182Z
+      stale_since: null
       credits: 0
     - kind: activity
       address: "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA"
-      status: unchanged
-      reason: factory signal unchanged; 24h window recounted from the signal page
+      status: read
+      reason: factory signal changed; 24h walk refreshed
       signal_value: null
-      signal: "0x572ae7feeaddbc4fd9fcabaa65748af8f9fb039b8083196c3d760c54b1da2ced"
+      signal: "0x33110e8a60701ca6571344f95e4de9d0756379642120a4d6b2f4f27430c08694"
       code_hash: 3cd490900c66ab69
-      checked_at: 2026-12-23T16:36:45.276Z
-      stale_since: 2026-12-22T16:43:36.116Z
+      checked_at: 2026-12-24T16:28:34.182Z
+      stale_since: null
       credits: 0
     - kind: top10
       address: "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6"
       status: read
       reason: token change signal changed
-      signal_value: 182
+      signal_value: 177
       signal: null
       code_hash: null
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: null
       credits: 20
     - kind: structure
       address: "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6"
       status: unchanged
       reason: contract code hash unchanged; verified ABI not re-read
-      signal_value: 182
+      signal_value: 177
       signal: null
       code_hash: 0eb8f1f8ff5c18d5
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: 2026-10-13T16:57:23.795Z
       credits: 0
     - kind: lp
       address: "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6"
       status: read
       reason: token change signal changed
-      signal_value: 182
+      signal_value: 177
       signal: null
       code_hash: null
-      checked_at: 2026-12-23T16:36:45.276Z
+      checked_at: 2026-12-24T16:28:34.182Z
       stale_since: null
       credits: 20
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-12-23T16:36:45.276Z
-  last_success_at: 2026-12-23T16:36:45.276Z
+  attempted_at: 2026-12-24T16:28:34.182Z
+  last_success_at: 2026-12-24T16:28:34.182Z
   reason: "evidenced provisional identity, relevant and active: daily (not editorial approval)"
 errors: []
