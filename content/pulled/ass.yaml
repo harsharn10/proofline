@@ -1,5 +1,5 @@
 slug: ass
-pulled_at: 2026-12-19T14:59:17.576Z # chain head 141983882 at read time
+pulled_at: 2026-12-26T15:41:13.221Z # chain head 147128538 at read time
 chain: robinhood-chain
 addresses:
   - address: "0x47cB7f9F0b6f4B7BbDa69Cb95F871a73C1687901"
@@ -17,7 +17,7 @@ addresses:
     safe: null
     created_block: 52791314
     created_at: 2026-09-02T18:36:50.000Z
-    holders: 930
+    holders: 929
     errors: []
   - address: "0xcE9C48cFa068947f77738c81Be406B53338E5B0d"
     label: RWAERC20LaunchpadFactory (token factory(); o1 current)
@@ -73,21 +73,77 @@ addresses:
 metrics: []
 market:
   token_address: "0x47cB7f9F0b6f4B7BbDa69Cb95F871a73C1687901"
-  pulled_at: 2026-12-19T14:59:17.576Z
-  pairs: []
-  liquidity_usd: null
-  volume_h24: null
-  trades_h24: null
-  price_usd: null
-  price_change_h24: null
-  market_cap_usd: null
-  fdv_usd: null
-  fdv: null
-  first_pair_at: null
-  top10_share: 0.7959649139244055
+  pulled_at: 2026-12-26T15:41:13.221Z
+  pairs:
+    - dex: uniswap
+      pair_address: "0x2b7478d7bc3ac5f92d451b799bc61ebfbde295f3d2f96734e481e9f73fd5f9a5"
+      quote_symbol: LULU
+      price_usd: 0.000009638
+      liquidity_usd: 7907.43
+      volume_h24: 36.43
+      volume_h6: null
+      txns_h24:
+        buys: 2
+        sells: 2
+      price_change_h24: -0.11
+      market_cap: 9638
+      fdv: 9638
+      created_at: 2026-09-02T18:36:50.000Z
+    - dex: uniswap
+      pair_address: "0x168c3cf4a95254c0dc92e561feabea27969ea56991af6781135b65e8d8e7ca63"
+      quote_symbol: ETH
+      price_usd: 0.000009654
+      liquidity_usd: 9.29
+      volume_h24: null
+      volume_h6: null
+      txns_h24:
+        buys: 0
+        sells: 0
+      price_change_h24: null
+      market_cap: 9654
+      fdv: 9654
+      created_at: 2026-12-25T20:36:32.000Z
+    - dex: uniswap
+      pair_address: "0x9726b36e68df0575aee7fb3611793288604ea692de1379a91fbcbdfe6a4e898e"
+      quote_symbol: USDG
+      price_usd: 0.000009081
+      liquidity_usd: 30.22
+      volume_h24: null
+      volume_h6: null
+      txns_h24:
+        buys: 0
+        sells: 0
+      price_change_h24: null
+      market_cap: 9081
+      fdv: 9081
+      created_at: 2026-09-02T19:02:47.000Z
+    - dex: uniswap
+      pair_address: "0xad3fe947ce22f94caefb156953f4529cf6bae6c3a6746af13763c1cb83240cf1"
+      quote_symbol: USDG
+      price_usd: 0.000008784
+      liquidity_usd: 3.41
+      volume_h24: null
+      volume_h6: null
+      txns_h24:
+        buys: 0
+        sells: 0
+      price_change_h24: null
+      market_cap: 8784
+      fdv: 8784
+      created_at: 2026-09-02T20:15:52.000Z
+  liquidity_usd: 7950.35
+  volume_h24: 36.43
+  trades_h24: 4
+  price_usd: 0.000009638
+  price_change_h24: -0.11
+  market_cap_usd: 9638
+  fdv_usd: 9638
+  fdv: 9638
+  first_pair_at: 2026-09-02T18:36:50.000Z
+  top10_share: 0.796388499908026
   top10_share_ex_pools: 0.2244707320133285
   burned_share: 0
-  top10_as_of: 2026-12-19T14:59:17.576Z
+  top10_as_of: 2026-12-26T15:41:13.221Z
   launchpad: null
   rialto: null
   pair_asset:
@@ -95,9 +151,9 @@ market:
     name: Lululemon
     address: "0x4e62068525ab11fe768e29dfd00ef909b9803016"
     category: stock
-    tokenized_value_usd: 233546.25
-    tokenized_shares: 2576.0671600000105
-    change_7d: -23133.08
+    tokenized_value_usd: 243282.72
+    tokenized_shares: 2529.4522700000107
+    change_7d: 14468.47
     source_url: https://analytics.rialto.xyz/tokenization
   volume_disagreement: null
   errors:
@@ -106,7 +162,7 @@ market:
     - step: launchpad
       message: creator 0xf86dfDb678D8E5d932100Ef479A59fa65a82a5Eb did not match a launchpad factory, curve or known launcher deployer
 structure:
-  pulled_at: 2026-12-19T14:59:17.576Z
+  pulled_at: 2026-12-26T15:41:13.221Z
   mint: no-mint-function
   mint_as_of: 2026-09-17T14:17:47.871Z
   renounced: null
@@ -117,34 +173,49 @@ structure:
       holder_kind: null
       reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
       as_of: null
+    - pair: "0x168c3cf4a95254c0dc92e561feabea27969ea56991af6781135b65e8d8e7ca63"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
+    - pair: "0x9726b36e68df0575aee7fb3611793288604ea692de1379a91fbcbdfe6a4e898e"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
+    - pair: "0xad3fe947ce22f94caefb156953f4529cf6bae6c3a6746af13763c1cb83240cf1"
+      locked_share: null
+      holder_kind: null
+      reason: pair id is not a 20-byte address; Uniswap v4 pool id, not checked
+      as_of: null
   errors:
     - step: renounced
       message: owner() was not present or could not be read
 activity:
-  pulled_at: 2026-12-19T14:59:17.576Z
+  pulled_at: 2026-12-26T15:41:13.221Z
   addresses:
     - address: "0x47cB7f9F0b6f4B7BbDa69Cb95F871a73C1687901"
       label: ASS token
       role: token
-      transactions_count: 6887
+      transactions_count: 6890
       token_transfers_count: 4
-      last_tx_at: 2026-12-15T14:12:00.000Z
+      last_tx_at: 2026-12-26T03:50:55.000Z
       last_method: approve
-      txns_24h: 0
+      txns_24h: 3
       launches_24h: null
-      window_as_of: 2026-12-19T14:59:17.576Z
+      window_as_of: 2026-12-26T15:41:13.221Z
       stale_since: null
       errors: []
     - address: "0xcE9C48cFa068947f77738c81Be406B53338E5B0d"
       label: RWAERC20LaunchpadFactory (token factory(); o1 current)
       role: factory
-      transactions_count: 4598
+      transactions_count: 4616
       token_transfers_count: 0
-      last_tx_at: 2026-12-19T00:01:12.000Z
+      last_tx_at: 2026-12-26T00:01:12.000Z
       last_method: batchSetQuoteStartTicks
-      txns_24h: 4
+      txns_24h: 1
       launches_24h: 0
-      window_as_of: 2026-12-19T14:59:17.576Z
+      window_as_of: 2026-12-26T15:41:13.221Z
       stale_since: null
       errors: []
     - address: "0xf86dfDb678D8E5d932100Ef479A59fa65a82a5Eb"
@@ -156,25 +227,25 @@ activity:
       last_method: initializeFactory
       txns_24h: 0
       launches_24h: 0
-      window_as_of: 2026-12-19T14:59:17.576Z
+      window_as_of: 2026-12-26T15:41:13.221Z
       stale_since: null
       errors: []
     - address: "0x0310cFEbE1D7A69f2414f6595bBe9d17c5342aCc"
       label: LaunchHook (Uniswap v4 hook on ASS/LULU)
       role: other
       transactions_count: 1
-      token_transfers_count: 8544
+      token_transfers_count: 8554
       last_tx_at: 2026-08-29T04:47:03.000Z
       last_method: initialize
       txns_24h: 0
       launches_24h: null
-      window_as_of: 2026-12-19T14:59:17.576Z
+      window_as_of: 2026-12-26T15:41:13.221Z
       stale_since: null
       errors: []
-  last_activity_at: 2026-12-19T00:01:12.000Z
+  last_activity_at: 2026-12-26T03:50:55.000Z
   txns_24h: 4
   launches_24h: 0
-  window_as_of: 2026-12-19T14:59:17.576Z
+  window_as_of: 2026-12-26T15:41:13.221Z
   stale_since: null
 reads:
   tier: live
@@ -184,9 +255,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0x0d753c3f374f38cb77ef7a2e18f6d81b5067c68791eccf4999504b0825d43e4b"
+      signal: "0x9378ec2b0f70c7114aea1a103fb3af2fc222a7de2aa6d0a90085dfeacbc6802e"
       code_hash: e9c7d84b737aa5a0
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 40
     - kind: activity
@@ -194,9 +265,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0x0d753c3f374f38cb77ef7a2e18f6d81b5067c68791eccf4999504b0825d43e4b"
+      signal: "0x9378ec2b0f70c7114aea1a103fb3af2fc222a7de2aa6d0a90085dfeacbc6802e"
       code_hash: e9c7d84b737aa5a0
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: address
@@ -204,9 +275,9 @@ reads:
       status: read
       reason: --full override; code hash unchanged, metadata not re-read
       signal_value: null
-      signal: "0xbbecfee5c1986f94442cbf116f6eb928f1b5cea78d3235ac6e86cb7180c569e3"
+      signal: "0xd3f88703c03262e70dd2341bf257abcebf04a12d4c5382f1b44f05f143e313bd"
       code_hash: 9b648b15c784efaa
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -214,9 +285,9 @@ reads:
       status: read
       reason: --full override; 24h walk refreshed
       signal_value: null
-      signal: "0xbbecfee5c1986f94442cbf116f6eb928f1b5cea78d3235ac6e86cb7180c569e3"
+      signal: "0xd3f88703c03262e70dd2341bf257abcebf04a12d4c5382f1b44f05f143e313bd"
       code_hash: 9b648b15c784efaa
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: address
@@ -226,7 +297,7 @@ reads:
       signal_value: null
       signal: "0xf799dbe3cb675a1fe19dc4c63cba1e36c1578a11445e6e4ba7e2698a1292cbce"
       code_hash: 692324fd6cbf86e5
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -236,7 +307,7 @@ reads:
       signal_value: null
       signal: "0xf799dbe3cb675a1fe19dc4c63cba1e36c1578a11445e6e4ba7e2698a1292cbce"
       code_hash: 692324fd6cbf86e5
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: address
@@ -246,7 +317,7 @@ reads:
       signal_value: null
       signal: "0x8584b447d244d806709fde6c54d30284e66ab681b10fe3172ab4b936c023ddc2"
       code_hash: c95cd7f581bba7ff
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: activity
@@ -256,43 +327,43 @@ reads:
       signal_value: null
       signal: "0x8584b447d244d806709fde6c54d30284e66ab681b10fe3172ab4b936c023ddc2"
       code_hash: c95cd7f581bba7ff
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: top10
       address: "0x47cB7f9F0b6f4B7BbDa69Cb95F871a73C1687901"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 4
       signal: null
       code_hash: null
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 20
     - kind: structure
       address: "0x47cB7f9F0b6f4B7BbDa69Cb95F871a73C1687901"
       status: unchanged
       reason: contract code hash unchanged; verified ABI not re-read
-      signal_value: null
+      signal_value: 4
       signal: null
       code_hash: e9c7d84b737aa5a0
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: 2026-09-17T14:17:47.871Z
       credits: 0
     - kind: lp
       address: "0x47cB7f9F0b6f4B7BbDa69Cb95F871a73C1687901"
       status: read
       reason: token change signal changed
-      signal_value: null
+      signal_value: 4
       signal: null
       code_hash: null
-      checked_at: 2026-12-19T14:59:17.576Z
+      checked_at: 2026-12-26T15:41:13.221Z
       stale_since: null
       credits: 0
 refresh:
   policy_version: 1
   status: complete
-  attempted_at: 2026-12-19T14:59:17.576Z
-  last_success_at: 2026-12-19T14:59:17.576Z
+  attempted_at: 2026-12-26T15:41:13.221Z
+  last_success_at: 2026-12-26T15:41:13.221Z
   reason: "shared infrastructure representative: weekly"
 errors: []
